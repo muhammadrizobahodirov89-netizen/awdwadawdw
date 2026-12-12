@@ -1,0 +1,6 @@
+{
+  "name": "Umida Liboslari",
+  "description": "Umida Liboslari — Toshkentdagi milliy va zamonaviy ayollar liboslari atelyesi hamda onlayn do'koni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
